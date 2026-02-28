@@ -1,0 +1,9 @@
+#+title: nww.nvim
+#+author: JanSzo
+
+* The Emacs Web Wowser but for Neovim
+  (so its the Neovim Web Wowser)
+
+** Features:
+    - Fetches a page
+    - prints the text on the page
